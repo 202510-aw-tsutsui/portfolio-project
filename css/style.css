@@ -435,6 +435,31 @@ a:hover { color: var(--black); }
   font-style: italic;
 }
 
+.color-swatch {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--text);
+  font-style: normal;
+}
+
+.color-swatch-chip {
+  width: 48px;
+  height: 24px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  background: var(--swatch-color);
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.35);
+  flex-shrink: 0;
+}
+
+.color-swatch-code {
+  font-family: var(--font-en);
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
 /* --- Status Badge --- */
 .badge {
   display: inline-flex;
